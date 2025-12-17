@@ -1,11 +1,15 @@
 {
   "type": "micro",
-  "wake_word": "Hey Iris",
+  "wake_word": "hey_iris",
   "author": "Kal",
-  "model": "./hey_iris.tflite",
-  "version": 1,
+  "version": 2,
+  "trained_languages": ["en"],
+  "model": "hey_iris.tflite",
   "micro": {
-    "probability_cutoff": 0.5,
-    "sliding_window_average_size": 10
+    "tensor_arena_size": 32768,
+    "probability_cutoff": 0.72,
+    "sliding_window_size": 6,
+    "feature_step_size": 10,
+    "minimum_esphome_version": "2024.7"
   }
 }
